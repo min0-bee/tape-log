@@ -21,7 +21,7 @@
 
 ![가사 확인](images/04_lyrics_check.jpg)
 
-> 이미지 속 가사는 저작권 때문에 흐리게 처리했습니다.
+> 이미지 속 가사는 저작권 때문에 회색 줄로 가렸습니다.
 
 ## 만든 과정
 
@@ -43,7 +43,7 @@
 
 **Tape Log** is a cassette-style music journaling app for macOS. While a song plays, you can leave a note on any single line of the lyrics, and your notes collect song by song. I planned, designed and built it on my own in three days, working with AI on the implementation, and I use it every day.
 
-This repository contains only an overview and screenshots. The source code is not public. Lyrics in the screenshots are blurred for copyright reasons.
+This repository contains only an overview and screenshots. The source code is not public. Lyrics in the screenshots are replaced with gray bars for copyright reasons.
 
 [Demo video (2:30)](https://youtu.be/CJT5z-jDHP4)
 
