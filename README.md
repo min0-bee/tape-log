@@ -15,11 +15,11 @@
 - **가사 창**: 재생 화면 오른쪽에 가사 창을 열어 곡을 들으면서 가사를 봄
 - **가사별 코멘트**: 원하는 가사 한 줄에 바로 감상을 남기고 곡별로 모아 봄
 
-![듣고, 열고, 남기고](images/02_flow.jpg)
+![듣고, 열고, 남기고](images/02_flow_v2.jpg)
 
-![자리에 맞춰 열리는 코멘트창](images/03_comment_window.jpg)
+![자리에 맞춰 열리는 코멘트창](images/03_comment_window_v2.jpg)
 
-![가사 확인](images/04_lyrics_check.jpg)
+![가사 확인](images/04_lyrics_check_v2.jpg)
 
 > 이미지 속 가사는 저작권 때문에 회색 줄로 가렸습니다.
 
