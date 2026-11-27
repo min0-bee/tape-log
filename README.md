@@ -41,7 +41,7 @@
 
 ## 소개 페이지
 
-[Tape Log 테스터 모집 페이지](https://claude.ai/artifact/FzJEM82UNSCu5tPGdMBhNG)
+[Tape Log 테스터 모집 페이지](https://min0-bee.github.io/tape-log/tester/)
 
 ---
 
@@ -53,7 +53,7 @@ This repository contains only an overview and screenshots. The source code is no
 
 [Demo video (2:30)](https://youtu.be/CJT5z-jDHP4)
 
-[Tester recruitment page](https://claude.ai/artifact/FzJEM82UNSCu5tPGdMBhNG)
+[Tester recruitment page](https://min0-bee.github.io/tape-log/tester/)
 
 ---
 
