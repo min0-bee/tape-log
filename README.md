@@ -39,6 +39,10 @@
 
 [재생부터 가사 열기, 가사별 코멘트까지 (2분 30초)](https://youtu.be/CJT5z-jDHP4)
 
+## 소개 페이지
+
+[Tape Log 테스터 모집 페이지](https://claude.ai/artifact/FzJEM82UNSCu5tPGdMBhNG)
+
 ---
 
 ## English
@@ -48,6 +52,8 @@
 This repository contains only an overview and screenshots. The source code is not public. Lyrics in the screenshots are replaced with gray bars for copyright reasons.
 
 [Demo video (2:30)](https://youtu.be/CJT5z-jDHP4)
+
+[Tester recruitment page](https://claude.ai/artifact/FzJEM82UNSCu5tPGdMBhNG)
 
 ---
 
