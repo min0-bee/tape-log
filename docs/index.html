@@ -327,13 +327,13 @@ footer p{font-size:15px;color:var(--muted)}
   var sl=t.querySelectorAll('.slide'),dots=document.getElementById('carDots'),pv=document.getElementById('carPrev'),nx=document.getElementById('carNext');
   for(var i=0;i<sl.length;i++){dots.appendChild(document.createElement('i'));}
   function fit(){var w=t.clientWidth;for(var q=0;q<sl.length;q++){sl[q].style.width=w+'px';sl[q].style.flex='0 0 '+w+'px';}}
-  fit();window.addEventListener('resize',function(){fit();});
+  fit();window.addEventListener('resize',function(){fit();upd();});window.addEventListener('load',function(){fit();upd();});
   function idx(){return Math.round(t.scrollLeft/(t.clientWidth+16));}
   function upd(){var k=idx();var d=dots.children;for(var j=0;j<d.length;j++){d[j].className=j===k?'on':'';}
     pv.disabled=k<=0;nx.disabled=k>=sl.length-1;}
   var pin=document.getElementById('pin'),car=document.getElementById('car'),mq=window.matchMedia('(min-width:900px) and (hover:hover)');
   var ok=!!pin&&mq.matches&&window.innerHeight<=window.screen.height*1.1&&window.innerHeight>=400;
-  if(ok)document.documentElement.className+=' pinon';
+  if(ok)document.documentElement.className+=' pinon';if(ok){fit();}
   function slideTo(k){t.scrollTo({left:k*(t.clientWidth+16),behavior:'smooth'});}
   function range(){return pin.offsetHeight-window.innerHeight;}
   function go(k){k=Math.max(0,Math.min(sl.length-1,k));
